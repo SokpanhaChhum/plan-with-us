@@ -2,7 +2,7 @@
 
 A travel-planning website where users plan trips, save destinations and manage their profile.
 
-**Live site:** https://sokpanhachhum.github.io/plan1111/
+**Live site:** https://sokpanhachhum.github.io/plan-with-us/
 
 ## Topic
 
