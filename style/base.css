@@ -1,0 +1,54 @@
+/*
+  PURPOSE:
+  Rules shared by every page: reset, page background and smooth scrolling.
+
+  LOAD ORDER:
+  Load before the other files in style/ (after Bootstrap).
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --sky-gradient: linear-gradient(
+    180deg,
+    #87ceeb 0%,
+    #b9e3f5 35%,
+    #e6f4fa 70%,
+    #ffffff 100%
+  );
+}
+
+/* Fonts, sizes and text colors used on every page */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #263746;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: #102f50;
+  font-weight: 700;
+}
+
+p {
+  color: #263746;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* "fixed" keeps the same sky colors on short and very long pages */
+body {
+  min-height: 100vh;
+  background: var(--sky-gradient) fixed;
+}

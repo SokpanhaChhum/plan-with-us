@@ -1,0 +1,53 @@
+/*
+  PURPOSE:
+  Buttons for the plan and edit destination forms.
+
+  SECTIONS:
+  1. Cancel and submit buttons (plan and edit pages)
+  2. Responsive design
+
+  USED BY:
+  plan.html and edit-desti.html.
+*/
+
+/* ---------- 1. Cancel and submit buttons ---------- */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.form-actions .btn-primary {
+  width: auto;
+  padding: 12px 24px;
+}
+
+.btn-cancel {
+  padding: 12px 20px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-cancel:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+/* ---------- 2. Responsive ---------- */
+@media (max-width: 600px) {
+  .form-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  .form-actions .btn-primary,
+  .btn-cancel {
+    width: 100%;
+    text-align: center;
+  }
+}
